@@ -1,0 +1,6 @@
+{
+  "name": "Mobro Invoice & Quotation Workspace",
+  "description": "Free local-first business workspace to create, customize, and export invoices and quotations with 40+ professional templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
